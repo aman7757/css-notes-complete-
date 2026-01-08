@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition in CSS</title>
+</head>
+<style>
+    .box{
+        height: 400px;
+        width: 400px;
+        background-color: bisque;
+        border: 2px solid black;
+        transition-property: all;
+        transition-duration: 4s;
+        transition-delay: 1s;
+        transition-timing-function: ease-in;
+    }
+    .box:hover{
+        width: 1200px;
+        height: 900px;
+        box-shadow: 5px 5px 5px palevioletred;
+        background-color: pink;
+    }
+</style>
+
+
+<body>
+    <div class="box">
+
+    </div>
+</body>
+</html>

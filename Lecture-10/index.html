@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow Effects</title>
+</head>
+<style>
+    :root{
+         --primary-color:black;
+        --custom-width:330px;
+    }
+    img{
+        height: 50px;
+        width: 50px;
+        margin: 5px;
+        padding: 5px;
+    }
+    .container{
+        background-color: beige;
+        height: 650px;
+        border: 2px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    h2{
+        margin: 3px;
+        padding: 2px;
+    }
+    p{
+        margin: 3px;
+        padding: 2px;
+    }
+    .box{
+       
+        background-color: azure;
+        width: var(--custom-width);
+        height: 330px;
+        border: 2px solid var(--primary-color);
+        margin: 5px;
+        padding: 5px;
+        /* box-shadow: 10px 15px brown; */              /* BOX SHADOW  */
+       
+        /* box-shadow: 10px 15px 50px brown; */         /* Blue Box Shadow  */
+       
+        /* box-shadow: 10px 10px 15px 50px black; */    /* spread box shadow */
+       
+        /* box-shadow: inset 10px 10px; */                    /* inside box shadow */
+
+        /* box-shadow: 10px 15px brown, 20px 30px black;  */        
+
+    }
+    #head1{
+        text-shadow: 2px 2px 3px pink;
+    }
+
+
+</style>
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="image.png" alt="">
+            <h2 id="head1">Welcome to AmanHelp</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus maiores eligendi quaerat fugit, molestiae consequatur illum dolores. Vero distinctio itaque in mollitia pariatur deserunt enim suscipit, facere veritatis. Ullam unde tenetur recusandae, illo, soluta aliquam debitis dolorem inventore quisquam vel reprehenderit non? Nemo quis inventore at. Exercitationem amet nobis distinctio?</p>
+        </div>
+    </div>
+</body>
+</html>

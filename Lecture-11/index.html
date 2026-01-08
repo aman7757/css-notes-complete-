@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS ANIMATIONS</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        width: 100vw;
+        height: 100vh;
+        background-color: antiquewhite;
+        border: 5px solid black;
+    }
+    .box{
+        width: 250px;
+        height: 40px;
+        border-radius: 10px;
+        background-color: aquamarine;
+        margin: 10px; 
+        border: 2px solid salmon;
+        position: relative;                       /* ANIMATIOMS */
+        animation-name: rightMovement;                  
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+        animation-delay: 1s;
+        animation-timing-function: ease-in;
+        animation-direction: alternate;
+        animation-fill-mode: none;
+        animation-play-state: running;
+    }
+
+    @keyframes rightMovement {
+        from{
+            top: 0;
+            left: 0;
+
+        }
+
+        to{
+            top: 0px;
+            left: 1250px;
+
+        }
+
+    }
+
+    #box2{
+        width: 250px;
+        height: 40px;
+        border-radius: 10px;
+        background-color: aquamarine;
+        margin: 10px; 
+        border: 2px solid salmon;
+        position: relative;
+        animation-name: leftMovement;
+         animation-duration: 5s;
+        animation-iteration-count: infinite;
+        animation-delay: 1s;
+        animation-timing-function: ease-in;
+        animation-direction: alternate;
+        animation-fill-mode: none;
+        animation-play-state: running;
+    }
+
+    @keyframes leftMovement {
+        from{
+            top: 600px;
+            left: 1250px;
+
+        }
+
+        to{
+            top: 600px;
+            left: 0px;
+
+        }
+
+    }
+    #circle{
+        width: 50px;
+        height: 50px;
+        border-radius: 500px;
+        background-color: yellow;
+        margin: 10px; 
+        border: 2px solid salmon;
+        position: relative;
+        top: 30%;
+        /* right: 150px; */
+        left: 50%;
+
+         animation-name: circleMovement;
+         animation-duration: 10s;
+        animation-iteration-count: infinite;
+        animation-delay: 0s;
+        animation-timing-function: ease-in-out;
+        animation-direction: alternate-reverse;
+        animation-fill-mode: none;
+        animation-play-state: running;
+    }
+
+    @keyframes circleMovement {
+        0%{
+             top: 1%;
+        /* right: 150px; */
+        left: 5%;
+        }
+        30%{
+            top: 5%;
+            left: 50%;
+        }
+        60%{
+            top: 70%;
+            left: 90%;
+        }
+        100%{
+            top: 3%;
+            left: 50%;
+        }
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="box">
+
+        </div>
+
+        <div id="box2"></div>
+        <div id="circle">
+
+        </div>
+    </div>
+</body>
+</html>

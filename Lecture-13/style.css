@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-color: brown;
+    border: 5px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: bisque;
+    border: 2px solid black;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+
+    transition: all 1s linear 0s;
+}
+
+.box:hover{
+    /* transform:rotate(45deg); */
+    /* transform: scale(2); */
+    /* transform: scale(0.5); */
+    /* transform: rotate(-45deg); */
+    /* transform: skew(45deg); */
+    transform: matrix(1,2,3,4,5,6);
+    /* transform: translate(300px); */
+}
+
+p{
+    font-size: 36px;
+}
